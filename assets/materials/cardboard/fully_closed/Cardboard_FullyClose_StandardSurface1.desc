@@ -1,0 +1,29 @@
+base:
+  m_guid: 747adf77da38dd7bf42e0a8b2bb
+  m_importer: .material
+  m_source: ""
+  m_name: Cardboard_FullyClose_StandardSurface1
+  m_importer_type: 12248969845253211364
+material:
+  vert_name: main_pbr.vert
+  frag_name: main_pbr.frag
+  material_name: Cardboard_FullyClose_StandardSurface1
+  albedo:
+    x: 0.800000012
+    y: 0.800000012
+    z: 0.800000012
+  metallic: 0
+  roughness: 0.5
+  blend_mode: 0
+  float_properties: ~
+  vec3_properties: ~
+  vec4_properties: ~
+  texture_properties:
+    u_AOMap: 00
+    u_RoughnessMap: 73a43ff733aa7829afb994890bc
+    u_DiffuseMap: 73a43cd7210b22357ed680b61ba
+    u_EmissiveMap: 73a43da702694393ea07d0cd2c3
+    u_NormalMap: 73a43f777bdb6dabe13926dd524
+    u_HeightMap: 73a43e57988b8b4f8343c9a7a22
+    u_SpecularMap: 00
+    u_MetallicMap: 73a43ee7cc5952bf10fef540f0b

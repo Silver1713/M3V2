@@ -1,0 +1,29 @@
+base:
+  m_guid: 74c260d78408e46e40498512b02
+  m_importer: .material
+  m_source: ""
+  m_name: CardboardBox_FullyClosed_StandardSurface7
+  m_importer_type: 12248969845253211364
+material:
+  vert_name: main_pbr.vert
+  frag_name: main_pbr.frag
+  material_name: CardboardBox_FullyClosed_StandardSurface7
+  albedo:
+    x: 0.800000012
+    y: 0.800000012
+    z: 0.800000012
+  metallic: 0
+  roughness: 0.5
+  blend_mode: 0
+  float_properties: ~
+  vec3_properties: ~
+  vec4_properties: ~
+  texture_properties:
+    u_AOMap: 00
+    u_RoughnessMap: 73a446b74e1a26ff97a7301c8eb
+    u_DiffuseMap: 73a43cd7210b22357ed680b61ba
+    u_EmissiveMap: 73a444574c8b06a2b0bff15245b
+    u_NormalMap: 73a44617580b481a89b01581886
+    u_HeightMap: 73a444f705eb76e0d006892c863
+    u_SpecularMap: 00
+    u_MetallicMap: 73a4458713e85d9f1b5134731e1
