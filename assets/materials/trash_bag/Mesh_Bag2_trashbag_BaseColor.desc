@@ -1,0 +1,7 @@
+base:
+  m_guid: 73a48ba73e1b25abb814509c47c
+  m_importer: .texture
+  m_source: materials\trash_bag\Mesh_Bag2_trashbag_BaseColor.png
+  m_name: Mesh_Bag2_trashbag_BaseColor.png
+  m_importer_type: 13238151832854353850
+compression: BC3_RGBA8

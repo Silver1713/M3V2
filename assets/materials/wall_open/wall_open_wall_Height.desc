@@ -1,0 +1,7 @@
+base:
+  m_guid: 73a4a1c7e52a086fefe2112bb82
+  m_importer: .texture
+  m_source: materials\wall_open\wall_open_wall_Height.png
+  m_name: wall_open_wall_Height.png
+  m_importer_type: 13238151832854353850
+compression: BC3_RGBA8

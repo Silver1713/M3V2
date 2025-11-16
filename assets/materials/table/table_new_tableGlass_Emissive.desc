@@ -1,0 +1,7 @@
+base:
+  m_guid: 73a47fb720fafc68f7c90497ff1
+  m_importer: .texture
+  m_source: materials\table\table_new_tableGlass_Emissive.png
+  m_name: table_new_tableGlass_Emissive.png
+  m_importer_type: 13238151832854353850
+compression: BC3_RGBA8

@@ -1,0 +1,7 @@
+base:
+  m_guid: 73a4834744aa7efa08baf1387e8
+  m_importer: .texture
+  m_source: materials\table\table_new_TableTop_BaseColor.png
+  m_name: table_new_TableTop_BaseColor.png
+  m_importer_type: 13238151832854353850
+compression: BC3_RGBA8

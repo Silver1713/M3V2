@@ -1,0 +1,7 @@
+base:
+  m_guid: 73a4a4475b298ebf84b016aa701
+  m_importer: .texture
+  m_source: materials\workbench\Prop_Desk_03_table_bottom_BaseColor.png
+  m_name: Prop_Desk_03_table_bottom_BaseColor.png
+  m_importer_type: 13238151832854353850
+compression: BC3_RGBA8
